@@ -4,7 +4,7 @@ Co-founder at [Koba](https://kobamoney.com).
 
 Final-year undergraduate at the University of Alberta.
 
-Building shared money tools that live in your group chat.
+Building the AI assistant for managing your money and plans in iMessage!
 
 ```text
 
