@@ -2,7 +2,7 @@
 
 Final year of Computing Science at the University of Alberta. Edmonton.
 
-[qendrimbeka.com](https://www.qendrimbeka.com) · [Résumé](https://www.qendrimbeka.com/resume/Qendrim_Beka_Resume.pdf) · [LinkedIn](https://linkedin.com/in/qendrimbeka) · [X](https://x.com/bekaqendrim)
+[qendrimbeka.com](https://www.qendrimbeka.com) · [Resume](https://www.qendrimbeka.com/resume/Qendrim_Beka_Resume.pdf) · [LinkedIn](https://linkedin.com/in/qendrimbeka) · [X](https://x.com/bekaqendrim)
 
 ### Products
 
